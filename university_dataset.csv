@@ -1,0 +1,101 @@
+stdid,name,gender,department,attendance,sem,cgpa,sub1,sub2,sub3,sub4,sub5,sub6,sub7,sub8,grade,talent,arrear
+S001,Arun,Male,CSE,92,3,8.4,85,78,88,90,76,84,80,86,A,Coding,0
+S002,Priya,Female,AIML,88,3,8.1,78,82,80,76,79,81,77,83,B,Data Analysis,0
+S003,Ravi,Male,ECE,75,5,7.2,68,72,70,65,74,69,71,67,C,Electronics,1
+S004,Anu,Female,EEE,80,5,7.6,72,75,78,70,73,74,76,71,B,Robotics,0
+S005,Kiran,Male,MECH,68,7,6.8,60,65,62,58,66,61,64,59,C,Design,2
+S006,Sneha,Female,CSE,95,1,9.1,92,88,90,94,91,89,93,90,A,Coding,0
+S007,Manoj,Male,AIML,90,1,8.7,85,87,86,84,88,89,83,86,A,ML Projects,0
+S008,Divya,Female,ECE,85,3,8.0,78,80,79,77,82,81,76,80,B,VLSI,0
+S009,Suresh,Male,EEE,72,3,7.0,65,68,70,64,69,66,67,63,C,Power Systems,1
+S010,Meena,Female,MECH,78,5,7.4,72,70,74,71,73,75,69,72,B,Manufacturing,0
+S011,Ajay,Male,CSE,91,5,8.5,88,84,86,90,85,87,83,89,A,Web Development,0
+S012,Nisha,Female,AIML,86,5,8.2,80,78,82,79,81,83,77,84,B,AI Research,0
+S013,Vignesh,Male,ECE,74,7,7.1,68,70,72,66,71,69,67,73,C,IoT,1
+S014,Pooja,Female,EEE,82,7,7.8,75,78,80,74,79,76,77,81,B,Automation,0
+S015,Santhosh,Male,MECH,69,1,6.9,62,64,66,60,65,63,61,67,C,CAD,2
+S016,Aishwarya,Female,CSE,94,3,9.0,90,92,88,91,89,93,87,94,A,UI Design,0
+S017,Rahul,Male,AIML,89,3,8.6,85,84,86,83,87,88,82,89,A,Deep Learning,0
+S018,Kavya,Female,ECE,83,5,8.0,78,80,79,81,82,77,76,84,B,Embedded Systems,0
+S019,Prakash,Male,EEE,71,5,7.0,66,68,65,67,69,64,63,70,C,Maintenance,1
+S020,Revathi,Female,MECH,76,7,7.3,70,72,74,71,73,69,75,68,B,Quality Control,0
+S021,Bala,Male,CSE,93,7,8.8,88,86,90,89,87,91,85,92,A,Cloud Computing,0
+S022,Keerthi,Female,AIML,87,7,8.3,82,80,84,81,83,85,79,86,B,Analytics,0
+S023,Naveen,Male,ECE,73,1,7.1,68,66,70,69,71,65,67,72,C,Networking,1
+S024,Sandhya,Female,EEE,81,1,7.7,76,78,74,75,79,77,73,80,B,Control Systems,0
+S025,Murugan,Male,MECH,67,3,6.7,60,62,64,61,65,63,59,66,C,Welding,2
+S026,Ramesh,Male,CSE,90,3,8.6,86,85,88,84,87,89,83,90,A,Full Stack,0
+S027,Lakshmi,Female,AIML,85,3,8.0,78,80,79,81,82,77,76,83,B,Data Science,0
+S028,Surya,Male,ECE,70,5,7.0,66,67,68,65,69,64,63,70,C,Signal Processing,1
+S029,Janani,Female,EEE,88,5,8.1,82,80,84,81,83,85,79,86,B,Smart Grid,0
+S030,Vijay,Male,MECH,65,7,6.5,58,60,62,59,63,61,57,64,C,Auto CAD,2
+S031,Harini,Female,CSE,96,1,9.3,94,92,93,95,91,94,90,96,A,App Development,0
+S032,Karthik,Male,AIML,91,1,8.8,88,87,89,86,90,91,85,92,A,AI Models,0
+S033,Monisha,Female,ECE,84,3,8.0,78,79,80,81,82,77,76,83,B,Microcontrollers,0
+S034,Ganesh,Male,EEE,73,3,7.2,68,70,69,67,71,66,65,72,C,Electrical Design,1
+S035,Deepak,Male,MECH,66,5,6.6,60,61,62,59,63,64,58,65,C,Tool Design,2
+S036,Swathi,Female,CSE,93,5,8.9,90,88,91,92,89,93,87,94,A,UX Design,0
+S037,Sathish,Male,AIML,88,5,8.4,84,83,85,82,86,87,81,88,B,ML Ops,0
+S038,Preethi,Female,ECE,82,7,7.9,76,78,79,80,81,75,74,82,B,PCB Design,0
+S039,Madhan,Male,EEE,70,7,7.0,66,67,65,68,69,64,63,70,C,Energy Audit,1
+S040,Roja,Female,MECH,75,1,7.3,70,71,72,73,74,69,68,75,B,Quality Testing,0
+S041,Pranav,Male,CSE,94,3,9.0,92,90,91,93,89,94,88,95,A,Competitive Coding,0
+S042,Anitha,Female,AIML,86,3,8.2,80,82,81,83,84,79,78,85,B,NLP,0
+S043,Saravanan,Male,ECE,72,5,7.1,68,69,70,67,71,66,65,72,C,Wireless,1
+S044,Keerthana,Female,EEE,85,5,8.0,78,80,82,79,81,83,77,84,B,Automation Testing,0
+S045,Rajesh,Male,MECH,68,7,6.8,62,64,65,63,66,61,60,67,C,Maintenance,2
+S046,Navya,Female,CSE,95,7,9.2,94,92,93,95,91,94,90,96,A,Product Design,0
+S047,Arvind,Male,AIML,90,7,8.7,86,88,87,85,89,90,84,91,A,Computer Vision,0
+S048,Sindhu,Female,ECE,83,1,8.0,78,80,79,81,82,77,76,84,B,FPGA,0
+S049,Kumar,Male,EEE,71,1,7.0,66,68,65,67,69,64,63,70,C,Substation,1
+S050,Pavithra,Female,MECH,77,3,7.4,72,73,74,75,76,71,70,77,B,Lean Manufacturing,0
+S051,Abhishek,Male,CSE,92,5,8.5,88,86,87,89,85,90,84,91,A,DevOps,0
+S052,Shalini,Female,AIML,87,5,8.3,82,84,83,81,85,86,80,87,B,Big Data,0
+S053,Yogesh,Male,ECE,74,7,7.2,68,70,72,69,71,66,67,73,C,Optical Comm,1
+S054,Malini,Female,EEE,83,7,7.9,76,78,80,77,79,81,75,82,B,Power Electronics,0
+S055,Senthil,Male,MECH,69,1,6.9,62,64,66,63,65,61,60,67,C,Industrial Safety,2
+S056,Kavitha,Female,CSE,94,3,9.0,90,92,91,93,89,94,88,95,A,UI Engineering,0
+S057,Nithin,Male,AIML,89,3,8.6,85,87,86,84,88,89,83,90,A,Reinforcement Learning,0
+S058,Reshma,Female,ECE,84,5,8.1,80,82,81,83,84,79,78,85,B,Robotics Vision,0
+S059,Raghav,Male,EEE,72,5,7.1,68,70,69,67,71,66,65,72,C,High Voltage,1
+S060,Chitra,Female,MECH,76,7,7.3,70,72,74,71,73,69,68,75,B,Production Planning,0
+S061,Arjun,Male,CSE,93,7,8.8,88,90,89,91,87,92,86,93,A,System Design,0
+S062,Megha,Female,AIML,88,7,8.4,84,86,85,83,87,88,82,89,B,AI Ethics,0
+S063,Bharath,Male,ECE,73,1,7.0,66,68,70,67,69,64,65,71,C,Microwave,1
+S064,Nandhini,Female,EEE,81,1,7.7,76,78,74,75,79,77,73,80,B,Electrical Safety,0
+S065,Logesh,Male,MECH,67,3,6.7,60,62,64,61,65,63,59,66,C,Machine Tools,2
+S066,Ishita,Female,CSE,95,5,9.2,94,92,93,95,91,94,90,96,A,Human Computer Interaction,0
+S067,Akhil,Male,AIML,90,5,8.7,86,88,87,85,89,90,84,91,A,AutoML,0
+S068,Priyal,Female,ECE,83,7,8.0,78,80,79,81,82,77,76,84,B,Sensor Networks,0
+S069,Manikandan,Male,EEE,71,7,7.0,66,68,65,67,69,64,63,70,C,Transformer Design,1
+S070,Sowmya,Female,MECH,77,1,7.4,72,73,74,75,76,71,70,77,B,Operations,0
+S071,Kishore,Male,CSE,92,3,8.6,86,88,87,89,85,90,84,91,A,Backend Systems,0
+S072,Anjali,Female,AIML,87,3,8.3,82,84,83,81,85,86,80,87,B,Prompt Engineering,0
+S073,Pradeep,Male,ECE,74,5,7.2,68,70,72,69,71,66,67,73,C,Antennas,1
+S074,Latha,Female,EEE,84,5,8.0,78,80,82,79,81,83,77,84,B,Energy Management,0
+S075,Muthu,Male,MECH,69,7,6.9,62,64,66,63,65,61,60,67,C,Hydraulics,2
+S076,Sanjana,Female,CSE,94,7,9.1,92,90,91,93,89,94,88,95,A,Frontend Engineering,0
+S077,Rohit,Male,AIML,89,7,8.5,85,87,86,84,88,89,83,90,A,Model Deployment,0
+S078,Hema,Female,ECE,82,1,8.0,78,80,79,81,82,77,76,84,B,Image Processing,0
+S079,Sekar,Male,EEE,72,1,7.1,68,70,69,67,71,66,65,72,C,Electrical Inspection,1
+S080,Prianka,Female,MECH,76,3,7.3,70,72,74,71,73,69,68,75,B,Supply Chain,0
+S081,Varun,Male,CSE,93,5,8.9,90,88,91,92,89,93,87,94,A,Distributed Systems,0
+S082,Neha,Female,AIML,88,5,8.4,84,86,85,83,87,88,82,89,B,Explainable AI,0
+S083,Siva,Male,ECE,73,7,7.1,68,69,70,67,71,66,65,72,C,Telecom,1
+S084,Revathi,Female,EEE,82,7,7.8,75,78,80,74,79,76,77,81,B,Power Quality,0
+S085,Karthi,Male,MECH,68,1,6.8,60,62,64,61,65,63,59,66,C,Foundry,2
+S086,Aditi,Female,CSE,95,3,9.3,94,92,93,95,91,94,90,96,A,Product Management,0
+S087,Sachin,Male,AIML,90,3,8.7,86,88,87,85,89,90,84,91,A,AI Startups,0
+S088,Pavani,Female,ECE,84,5,8.1,80,82,81,83,84,79,78,85,B,Medical Electronics,0
+S089,Ramesh,Male,EEE,71,5,7.0,66,68,65,67,69,64,63,70,C,Power Distribution,1
+S090,Sharmila,Female,MECH,77,7,7.4,72,73,74,75,76,71,70,77,B,Process Planning,0
+S091,Aditya,Male,CSE,92,1,8.6,86,88,87,89,85,90,84,91,A,Algorithms,0
+S092,Nandita,Female,AIML,87,1,8.3,82,84,83,81,85,86,80,87,B,AI Policy,0
+S093,Suresh,Male,ECE,74,3,7.2,68,70,72,69,71,66,67,73,C,Digital Signal Proc,1
+S094,Lavanya,Female,EEE,83,3,8.0,78,80,82,79,81,83,77,84,B,Renewable Energy,0
+S095,Selvam,Male,MECH,69,5,6.9,62,64,66,63,65,61,60,67,C,Workshop Practice,2
+S096,Priyanka,Female,CSE,94,5,9.1,92,90,91,93,89,94,88,95,A,Software Testing,0
+S097,Vishal,Male,AIML,89,5,8.6,85,87,86,84,88,89,83,90,A,AI Security,0
+S098,Anitha,Female,ECE,83,7,8.0,78,80,79,81,82,77,76,84,B,Control Electronics,0
+S099,Gopal,Male,EEE,72,7,7.1,68,70,69,67,71,66,65,72,C,Industrial Power,1
+S100,Sruthi,Female,MECH,76,1,7.3,70,72,74,71,73,69,68,75,B,Operations Research,0

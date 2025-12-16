@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.charts {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+.chart-box {
+  background: white;
+  width: 45%;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.student-box {
+  background: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.student-box select {
+  padding: 8px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.student-info {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.filters select,
+.filters input {
+  padding: 8px;
+  font-size: 16px;
+  width: 48%;
+}
+
+.table-section {
+  margin: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #2c3e50;
+  color: white;
+}
+
+.grade-A { color: green; font-weight: bold; }
+.grade-B { color: blue; font-weight: bold; }
+.grade-C { color: orange; font-weight: bold; }
+.grade-F { color: red; font-weight: bold; }
